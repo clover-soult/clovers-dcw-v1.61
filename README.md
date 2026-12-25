@@ -1,3 +1,6 @@
+extra; (only for Arrascord members that come from Arrascord)
+ANYONE who gets a roll from chart 3 or more will be able to design up to 10 difficulties through any of the charts 7 through 12, with their colors, gradients and even the note when you get it. they will properly get credits if they want. TRY TO GET A ROLL FROM CHART 3, 4, 5 OR 6 FOR THIS HUGE PRIZE
+
 Clover's Difficulty Chart is a difficulty-based spinning wheel game where every spin has a chance of landing on increasingly rare difficulties.
 
 The game features 6 charts, each containing a collection of difficulties with different rarity levels. The goal is to spin the wheel and see how rare a difficulty you can obtain. As you progress through the charts, the odds become increasingly extreme.
